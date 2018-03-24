@@ -7,3 +7,7 @@
 
 # Valor intrínseco
 > Valor que tienen los animales sintientes, debido a su capacidad de valorar su propia vida, independientemente de que otros lo hagan.
+
+# Derechos Animales
+> Son derechos morales que se descubren a través de la lógica y las evidencias empíricas. 
+> Cuando hablamos de Derechos Animales, la gente suele pensar que se trata de un mero acuerdo o convención social, pero se trata de **justicia** elemental, de derechos morales. 
